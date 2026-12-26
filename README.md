@@ -1,70 +1,91 @@
-# Getting Started with Create React App
+# 🏙️ Conecta Gurupi
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+> Laboratório urbano digital que aproxima poder público, universidades e empresas para resolver problemas da cidade.
 
-## Available Scripts
+🔗 **No ar:** https://gurupi-conecta.vercel.app
 
-In the project directory, you can run:
+O Conecta parte de uma ideia simples: a prefeitura publica os desafios da cidade, os estudantes propõem soluções e as empresas apoiam as melhores. Cada público tem o seu portal, e um painel mostra os indicadores de Gurupi. É um protótipo navegável, com **dados de demonstração**.
 
-### `npm start`
+## 📸 Telas
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+> Prints feitos com o projeto rodando localmente. Os números são de demonstração.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+**Página inicial**
 
-### `npm test`
+![Página inicial](docs/screenshots/01-inicio.png)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="docs/screenshots/02-poder-publico.png" alt="Portal do Poder Público: desafios e demandas da cidade"><br><sub>Portal do Poder Público: desafios e demandas da cidade</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/03-academico.png" alt="Portal do Observatório Acadêmico: demandas e envio de soluções"><br><sub>Portal do Observatório Acadêmico: demandas e envio de soluções</sub></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="docs/screenshots/04-empresarial.png" alt="Portal do Hub Empresarial: patrocínio e talentos"><br><sub>Portal do Hub Empresarial: patrocínio e talentos</sub></td>
+<td width="50%" valign="top"><img src="docs/screenshots/05-gurupi-inteligente.png" alt="Gurupi Inteligente: painel de indicadores"><br><sub>Gurupi Inteligente: painel de indicadores</sub></td>
+</tr>
+</table>
 
-### `npm run build`
+<table>
+<tr>
+<td align="center" valign="top"><img src="docs/screenshots/06-celular.png" alt="No celular" width="210"><br><sub>No celular</sub></td>
+</tr>
+</table>
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## ✨ Funcionalidades
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- **Poder Público:** publica desafios, acompanha indicadores e consulta o mapa de dados.
+- **Observatório Acadêmico:** filtra demandas por tipo e área e envia TCCs, projetos e pesquisas.
+- **Hub Empresarial:** avalia projetos, patrocina ideias e encontra talentos.
+- **Gurupi Inteligente:** indicadores de educação, saúde e segurança, com modo escuro.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 🛠️ Tecnologias
 
-### `npm run eject`
+| Camada | Tecnologia |
+|---|---|
+| Interface | React 19, Tailwind CSS |
+| Animações | Framer Motion |
+| Rotas | React Router 7 |
+| Base | Create React App |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🚀 Como rodar
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Pré-requisito: Node.js 18 ou superior.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+git clone https://github.com/maxpowernet/gurupi_conecta.git
+cd gurupi_conecta
+npm install
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+A página abre em `http://localhost:3000`.
 
-## Learn More
+| Comando | O que faz |
+|---|---|
+| `npm start` | Servidor de desenvolvimento |
+| `npm run build` | Versão de produção na pasta `build/` |
+| `npm test` | Testes |
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 🗄️ Dados
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Não usa banco de dados. As informações são exemplos escritos no próprio código.
 
-### Code Splitting
+## 📁 Estrutura
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```text
+gurupi_conecta/src/
+├── pages/            portais e painel Gurupi Inteligente
+├── components/
+│   ├── portal/       poder público
+│   ├── academico/
+│   └── empresarial/
+└── assets/
+```
 
-### Analyzing the Bundle Size
+## 🔗 Projetos relacionados
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- [`gurupi-digi-hub`](https://github.com/maxpowernet/gurupi-digi-hub): cópia deste projeto, com o mesmo código.
 
-### Making a Progressive Web App
+## 👤 Autor
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Desenvolvido por **[Max Eldon](https://github.com/maxpowernet)**.
